@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embervale — Survive the Long Night</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div id="bars">
+      <div class="bar"><span class="label">❤ Health</span><div class="track"><div id="healthFill" class="fill health"></div></div><span id="healthNum" class="num">100</span></div>
+      <div class="bar"><span class="label">🍖 Hunger</span><div class="track"><div id="hungerFill" class="fill hunger"></div></div><span id="hungerNum" class="num">100</span></div>
+      <div class="bar"><span class="label">✦ Stamina</span><div class="track"><div id="staminaFill" class="fill stamina"></div></div><span id="staminaNum" class="num">100</span></div>
+    </div>
+    <div id="clock">
+      <div id="dayLabel">Day 1</div>
+      <div id="timeDial"><div id="sunMoon">☀</div></div>
+      <div id="phaseLabel">Morning</div>
+    </div>
+    <div id="score">Survived 0 days · 0 wolves driven off</div>
+  </div>
+  <div id="inventory"></div>
+  <div id="craftBar"></div>
+  <div id="toast"></div>
+  <div id="hint">WASD move · Click / Space axe · E eat · Q cook · 1/2/3 build · P pause</div>
+  <div id="overlay"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
